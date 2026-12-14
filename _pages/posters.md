@@ -2,7 +2,7 @@
 permalink: posters
 ---
 
-![Banner](/assets/Vienna.png){:height="auto" width="100%"}
+![Banner]({{ site.baseurl }}/assets/Vienna.png){:height="auto" width="100%"}
 
 
 <h1>Call for Poster</h1>

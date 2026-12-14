@@ -2,9 +2,9 @@
 permalink: program
 ---
 
-<script type="text/javascript" src="/assets/js/timeconvert.js"></script>
+<script type="text/javascript" src="{{ site.baseurl }}/assets/js/timeconvert.js"></script>
 
-![Banner](/assets/Vienna.png){:height="auto" width="100%"}
+![Banner]({{ site.baseurl }}/assets/Vienna.png){:height="auto" width="100%"}
 
 <style>
   .program-intro {
@@ -178,7 +178,7 @@ permalink: program
 
   <tr class="program-keynote">
     <td>09:00–10:00</td>
-    <td colspan="2"><strong>Joint Keynote 1: From JUPITER to the Stars – Experience and Results from Europe’s First Exascale System</strong> (<a href="/assets/slides/EuroMPI-IWOMP-2026_Keynote_Herten_From JUPITER to the Stars.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=ylbiHP686R0">video</a>)<br>
+    <td colspan="2"><strong>Joint Keynote 1: From JUPITER to the Stars – Experience and Results from Europe’s First Exascale System</strong> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-IWOMP-2026_Keynote_Herten_From JUPITER to the Stars.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=ylbiHP686R0">video</a>)<br>
       <i>Andreas Herten, Jülich Supercomputing Centre</i> <span class="program-room">· Böcklsaal (1st floor)</span>
       <details>
       <summary>Abstract</summary>
@@ -205,7 +205,7 @@ permalink: program
     <td></td>
     <td>
       <div class="talk">
-        <span class="talk-title">Core MPI</span> (<a href="/assets/slides/EuroMPI-2026-10-07-Zhou_Core MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=Qm4g35qEprU">video</a>)<br>
+        <span class="talk-title">Core MPI</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-07-Zhou_Core MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=Qm4g35qEprU">video</a>)<br>
         <span class="talk-presenter">Hui Zhou</span>
         <details>
         <summary>Abstract</summary>
@@ -215,7 +215,7 @@ permalink: program
       </div>
 
       <div class="talk">
-        <span class="talk-title">Concepts in Practice: C++ MPI Bindings for the HPC Ecosystem. From a Standardizable Core to a Composable Interface</span> (<a href="/assets/slides/EuroMPI-2026-10-07-Uhl_Concepts in Practice: C++ MPI Bindings for the HPC Ecosystem. From a Standardizable Core to a Composable Interface.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=odDrRxfuiok">video</a>)<br>
+        <span class="talk-title">Concepts in Practice: C++ MPI Bindings for the HPC Ecosystem. From a Standardizable Core to a Composable Interface</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-07-Uhl_Concepts in Practice: C++ MPI Bindings for the HPC Ecosystem. From a Standardizable Core to a Composable Interface.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=odDrRxfuiok">video</a>)<br>
         <span class="talk-presenter">Tim Niklas Uhl</span>
         <details>
         <summary>Abstract</summary>
@@ -225,7 +225,7 @@ permalink: program
       </div>
 
       <div class="talk">
-        <span class="talk-title">Write Once, Communicate Anywhere: API Design for Performance-Portable Communication</span> (<a href="/assets/slides/EuroMPI-2026-10-07-DosSantos_Write Once, Communicate Anywhere_ API Design for Performance-Portable Communication.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=U96-gpPgeBY">video</a>)<br>
+        <span class="talk-title">Write Once, Communicate Anywhere: API Design for Performance-Portable Communication</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-07-DosSantos_Write Once, Communicate Anywhere_ API Design for Performance-Portable Communication.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=U96-gpPgeBY">video</a>)<br>
         <span class="talk-presenter">Gabriel Dos Santos</span>
         <details>
         <summary>Abstract</summary>
@@ -267,7 +267,7 @@ permalink: program
     <td></td>
     <td>
       <div class="talk">
-        <span class="talk-title">Allocation Tracking and Parameter Checking for Parallel Programming Models using Contracts</span> (<a href="/assets/slides/EuroMPI-2026-10-07-Oraji_Allocation Tracking and Parameter Checking for Parallel Programming Models using Contracts.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=Gqo1D24SDNE">video</a>)<br>
+        <span class="talk-title">Allocation Tracking and Parameter Checking for Parallel Programming Models using Contracts</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-07-Oraji_Allocation Tracking and Parameter Checking for Parallel Programming Models using Contracts.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=Gqo1D24SDNE">video</a>)<br>
         <span class="talk-presenter">Yussur Mustafa Oraji</span>
         <details>
         <summary>Abstract</summary>
@@ -277,7 +277,7 @@ permalink: program
       </div>
 
       <div class="talk">
-        <span class="talk-title">How Caching Distorts MPI Point-to-Point Performance</span> (<a href="/assets/slides/EuroMPI-2026-10-07-Bartelheimer_How Caching Distorts MPI Point-to-Point Performance.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=JO0rja3eIeI">video</a>)<br>
+        <span class="talk-title">How Caching Distorts MPI Point-to-Point Performance</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-07-Bartelheimer_How Caching Distorts MPI Point-to-Point Performance.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=JO0rja3eIeI">video</a>)<br>
         <span class="talk-presenter">Niklas Bartelheimer</span>
         <details>
         <summary>Abstract</summary>
@@ -320,22 +320,22 @@ permalink: program
     <td>
       <div class="talk">
         <span class="talk-title">A Dynamic Execution Model for HPC Task Graphs Using MPI Sessions and DPP</span><br>
-        <span class="talk-presenter">Dominik Huber, Ali Berat Cetin, Martin Schreiber and Martin Schulz</span> (<a href="/assets/posters/eurompi2026_poster-official_dominik_huber.pdf">poster</a>)
+        <span class="talk-presenter">Dominik Huber, Ali Berat Cetin, Martin Schreiber and Martin Schulz</span> (<a href="{{ site.baseurl }}/assets/posters/eurompi2026_poster-official_dominik_huber.pdf">poster</a>)
       </div>
 
       <div class="talk">
         <span class="talk-title">A Faithful MPI-5.0 Reference for AI-Assisted Implementation Coverage Comparison</span><br>
-        <span class="talk-presenter">Anthony Skjellum and C. Nicole Avans</span> (<a href="/assets/posters/eurompi2026_poster-official_nicole_avans.pdf">poster</a>)
+        <span class="talk-presenter">Anthony Skjellum and C. Nicole Avans</span> (<a href="{{ site.baseurl }}/assets/posters/eurompi2026_poster-official_nicole_avans.pdf">poster</a>)
       </div>
 
       <div class="talk">
         <span class="talk-title">Evaluation of MPI's Derived Datatypes on modern GPU Systems</span><br>
-        <span class="talk-presenter">Mike Soehner, Christoph Niethammer and José Gracia</span> (<a href="/assets/posters/eurompi2026_poster-official_mike_soehner.pdf">poster</a>)
+        <span class="talk-presenter">Mike Soehner, Christoph Niethammer and José Gracia</span> (<a href="{{ site.baseurl }}/assets/posters/eurompi2026_poster-official_mike_soehner.pdf">poster</a>)
       </div>
 	  
 	  <div class="talk">
 		<span class="talk-title">OSCAR: One-Sided Communications Automatic Rewriting</span><br>
-        <span class="talk-presenter">Radjasouria Vinayagame, Van Man Nguyen, Samuel Thibault and Emmanuelle Saillard</span> (<a href="/assets/posters/eurompi2026_poster-official_radjasouria_vinayagame.pdf">poster</a>)
+        <span class="talk-presenter">Radjasouria Vinayagame, Van Man Nguyen, Samuel Thibault and Emmanuelle Saillard</span> (<a href="{{ site.baseurl }}/assets/posters/eurompi2026_poster-official_radjasouria_vinayagame.pdf">poster</a>)
       </div>
     </td>
     <td>
@@ -361,7 +361,7 @@ permalink: program
     <td colspan="2">
       <strong>Social Event</strong><br>
       EuroMPI &amp; IWOMP Joint Dinner in the Grinzinger Keller at the Rathauskeller<br>
-      <a href="/venue#social-event">Location &amp; directions</a>
+      <a href="{{ site.baseurl }}/venue#social-event">Location &amp; directions</a>
     </td>
   </tr>
 </tbody>
@@ -374,7 +374,7 @@ permalink: program
 
   <tr class="program-keynote">
     <td>09:00–10:00</td>
-    <td colspan="2"><strong>Joint Keynote 2:</strong> Who Decides? Beyond Runtime Defaults, Toward Adaptive Multi-Device OpenMP (<a href="/assets/slides/EuroMPI-IWOMP-2026_Keynote_Ciorba_Who Decides.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=pB5moBYhhjw">video</a>)<br>
+    <td colspan="2"><strong>Joint Keynote 2:</strong> Who Decides? Beyond Runtime Defaults, Toward Adaptive Multi-Device OpenMP (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-IWOMP-2026_Keynote_Ciorba_Who Decides.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=pB5moBYhhjw">video</a>)<br>
       <i>Florina M. Ciorba, University of Basel</i> <span class="program-room">· Böcklsaal (1st floor)</span>
       <details>
       <summary>Abstract</summary>
@@ -407,7 +407,7 @@ permalink: program
     <td></td>
     <td>
       <div class="talk">
-        <span class="talk-title">Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Träff_Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=ueTUN8jYxy8">video</a>)<br>
+        <span class="talk-title">Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Träff_Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=ueTUN8jYxy8">video</a>)<br>
         <span class="talk-presenter">Jesper Larsson Träff</span>
         <details>
         <summary>Abstract</summary>
@@ -417,7 +417,7 @@ permalink: program
       </div>
 
       <div class="talk">
-        <span class="talk-title">A Unified Two-Dimensional Design Space for the MPI All-to-All Collective</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Fan_A Unified Two-Dimensional Design Space for the MPI All-to-All Collective.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=t_PeNON3rDg">video</a>)<br>
+        <span class="talk-title">A Unified Two-Dimensional Design Space for the MPI All-to-All Collective</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Fan_A Unified Two-Dimensional Design Space for the MPI All-to-All Collective.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=t_PeNON3rDg">video</a>)<br>
         <span class="talk-presenter">Ke Fan</span>
         <details>
         <summary>Abstract</summary>
@@ -427,7 +427,7 @@ permalink: program
       </div>
 
       <div class="talk">
-        <span class="talk-title">The Allgather-merge Collective Operation: Algorithms, Implementation, Performance</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Ender_The Allgather-merge Collective Operation: Algorithms, Implementation, Performance.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=OslgenVP1X8">video</a>)<br>
+        <span class="talk-title">The Allgather-merge Collective Operation: Algorithms, Implementation, Performance</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Ender_The Allgather-merge Collective Operation: Algorithms, Implementation, Performance.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=OslgenVP1X8">video</a>)<br>
         <span class="talk-presenter">Leonhard Ender</span>
         <details>
         <summary>Abstract</summary>
@@ -466,7 +466,7 @@ permalink: program
   </tr>
   <tr>
 	  <td></td>
-      <td style="vertical-align:top;">What Happens in MPI Shouldn't Stay in MPI - Making Communication Visible for Learning and Performance Analysis (60 min) (<a href="/assets/slides/EuroMPI-2026_Invited_talk_Roth_What Happens in MPI Shouldn&apos;t Stay in MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=w7tYe8XBSPw">video</a>)<br>
+      <td style="vertical-align:top;">What Happens in MPI Shouldn't Stay in MPI - Making Communication Visible for Learning and Performance Analysis (60 min) (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026_Invited_talk_Roth_What Happens in MPI Shouldn&apos;t Stay in MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=w7tYe8XBSPw">video</a>)<br>
       <i>Anna-Lena Roth</i>
       <details>
       <summary>Abstract</summary>
@@ -516,7 +516,7 @@ permalink: program
     <td></td>
     <td>
        <div class="talk">
-        <span class="talk-title">Extending MPI for Portable Payload Compression</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Clauss_Extending MPI for Portable Payload Compression.pdf">slides</a>)<br>
+        <span class="talk-title">Extending MPI for Portable Payload Compression</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Clauss_Extending MPI for Portable Payload Compression.pdf">slides</a>)<br>
         <span class="talk-presenter">Carsten Clauss</span>
         <details>
         <summary>Abstract</summary>
@@ -527,7 +527,7 @@ permalink: program
 
 
       <div class="talk">
-        <span class="talk-title">Adaptive compression techniques for ad-hoc parallel file systems based on MPI</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Muñoz_Adaptive compression techniques for ad-hoc parallel file systems based on MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=y_h3sT8F0sE">video</a>)<br>
+        <span class="talk-title">Adaptive compression techniques for ad-hoc parallel file systems based on MPI</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Muñoz_Adaptive compression techniques for ad-hoc parallel file systems based on MPI.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=y_h3sT8F0sE">video</a>)<br>
         <span class="talk-presenter">Dario Muñoz-Muñoz</span>
         <details>
         <summary>Abstract</summary>
@@ -537,7 +537,7 @@ permalink: program
       </div>
 	  
       <div class="talk">
-        <span class="talk-title">Making MPI Collectives Pluggable</span> (<a href="/assets/slides/EuroMPI-2026-10-08-Clauss_Making MPI Collectives Pluggable.pdf">slides</a>)<br>
+        <span class="talk-title">Making MPI Collectives Pluggable</span> (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-08-Clauss_Making MPI Collectives Pluggable.pdf">slides</a>)<br>
         <span class="talk-presenter">Carsten Clauss</span>
         <details>
         <summary>Abstract</summary>
@@ -572,13 +572,13 @@ permalink: program
 
 <h2>Friday, 9 October 2026</h2>
 
-<p>Rooms: everything in ADEG19 (ground floor). See <a href="/venue#rooms">venue</a>.</p>
+<p>Rooms: everything in ADEG19 (ground floor). See <a href="{{ site.baseurl }}/venue#rooms">venue</a>.</p>
 
 <div class="program-day"> <table class="program-table"> <thead> <tr> <th class="program-time">Time</th> <th>EuroMPI</th> <th>IWOMP</th> </tr> </thead> <tbody> <tr class="program-registration"> <td>08:30–09:00</td> <td colspan="2">Registration &amp; Coffee</td> </tr>
 
   <tr class="program-keynote">
     <td>09:00–10:00</td>
-    <td colspan="2"><strong>Joint Keynote 3:</strong> Experiences with AI-Driven Development in HPC Software (<a href="/assets/slides/EuroMPI-IWOMP-2026_Keynote_Hammond_Experiences with AI-Driven Development in HPC Software.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=epfZhoOZGxY">video</a>)<br>
+    <td colspan="2"><strong>Joint Keynote 3:</strong> Experiences with AI-Driven Development in HPC Software (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-IWOMP-2026_Keynote_Hammond_Experiences with AI-Driven Development in HPC Software.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=epfZhoOZGxY">video</a>)<br>
       <i>Jeff Hammond, NVIDIA</i>
 
       <details><summary>Abstract</summary>
@@ -599,7 +599,7 @@ permalink: program
     <td></td>
     <td>
       <div class="talk">
-        <span class="talk-title">Leveraging the MPI ABI for Binary-Level Detection of MPI Traits</span> (EuroMPI 2026 best paper) (<a href="/assets/slides/EuroMPI-2026-10-09-Jammer_Leveraging the MPI ABI for Binary-Level Detection of MPI Traits.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=DaT67u2KFhI">video</a>)<br>
+        <span class="talk-title">Leveraging the MPI ABI for Binary-Level Detection of MPI Traits</span> (EuroMPI 2026 best paper) (<a href="{{ site.baseurl }}/assets/slides/EuroMPI-2026-10-09-Jammer_Leveraging the MPI ABI for Binary-Level Detection of MPI Traits.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=DaT67u2KFhI">video</a>)<br>
         <span class="talk-presenter">Tim Jammer</span>
         <details>
         <summary>Abstract</summary>

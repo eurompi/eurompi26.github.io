@@ -2,8 +2,8 @@
 permalink: index
 ---
 
-![Banner](/assets/Vienna.png){:height="auto" width="100%"} 
-<!-- ![Banner](/assets/banner_hamburg.jpg){:height="auto" width="100%"} -->
+![Banner]({{ site.baseurl }}/assets/Vienna.png){:height="auto" width="100%"} 
+<!-- ![Banner]({{ site.baseurl }}/assets/banner_hamburg.jpg){:height="auto" width="100%"} -->
 
 <h1>Welcome to EuroMPI'26</h1> 
   <p class="lead">October 7 - October 9 2026, Vienna, Austria</p>
